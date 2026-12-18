@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-I'm a Computer Science and Engineering (AI &amp; ML) student passionate about frontend development and creating responsive, user-friendly web applications. I enjoy building modern web experiences using React.js, Next.js, JavaScript, and REST APIs while continuously improving my problem-solving skills.
+I'm a Computer Science and Engineering (AI &amp; ML) student passionate about exploring AI-driven technologies and building intelligent solutions. I’m interested in machine learning, deep learning, and developing practical applications that solve real-world problems. Alongside my AI & ML journey, I enjoy frontend development and creating responsive, user-friendly web applications using React.js, Next.js, and JavaScript. I’m continuously learning, experimenting with new technologies, and strengthening my problem-solving skills with the goal of building innovative solutions and growing as an AI & ML developer.
 
 😄 &nbsp;Pronouns: **She/her**
 
